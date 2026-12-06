@@ -184,7 +184,7 @@ author_profile: true
 			<td height="112" style="border: 1px solid transparent">
 			  <p style="text-indent: 0em">
 				<a href="https://arxiv.org/abs/2403.11672"> <b>WIA-LD2ND: Wavelet-based Image Alignment for Self-supervised Low-Dose CT Denoising</b> </a> <br>
-				Haoyu Zhao, Guyu Liang, Zhou Zhao, Bo Du, Yongchao Xu, <b>Rui Yu</b><br>
+				Haoyu Zhao, Yuliang Gu, Zhou Zhao, Bo Du, Yongchao Xu, <b>Rui Yu</b><br>
 				International Conference on Medical Image Computing and Computer-Assisted Intervention (<b>MICCAI</b>), 2024.<br>
 				[<a href="https://arxiv.org/pdf/2403.11672">paper</a>]
 			  </p>
