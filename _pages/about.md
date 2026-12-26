@@ -18,7 +18,7 @@ I lead the <a href="/lab/"><strong>Intelligent Vision and Interaction (InVision)
 * **AI in Medicine and Healthcare:** We develop robust and reliable AI to tackle high-stakes challenges in healthcare. Our goal is to enhance the quality of *medical imaging* and create specialized machine learning systems for tasks like segmentation and anomaly detection, providing powerful tools to support clinical decision-making. 
 
 
-## 🎓 To Prospective Students
+<!-- ## 🎓 To Prospective Students
 
 I am seeking motivated students interested in computer vision and/or human-computer interaction research. If you are a student at the UofL or in the Louisville area and wish to explore research opportunities, please email me.
 
@@ -26,8 +26,7 @@ I am seeking motivated students interested in computer vision and/or human-compu
 
 <span style="color:#E58C7C">I have fully-funded Ph.D. student positions starting from Fall 2027. Feel free to contact me regarding PhD applications, internships, and visiting students/scholars.</span>
 
-<!-- [CSE@UofL Ph.D. Program](https://catalog.louisville.edu/graduate/programs-study/doctor-philosophy-computer-science-engineering/#admissiontext) -->
-<!-- (Application deadline: May 1st 2027 for Fall semester) -->
+-->
 
 ## 📣 Call for Papers
 
@@ -38,6 +37,8 @@ I am serving as a guest editor for the special issue <a href="https://www.mdpi.c
 <div style="max-height: 400px; overflow-y: auto; padding: 1em; font-size: 0.9em; border: 1px solid #ccc; border-radius: 8px;">
 
 <ul style="list-style-type: '📌 '; padding-left: 1.2em; margin-top: 0; margin-bottom: 0;">
+	<li style="margin-bottom: 0.4em;"><strong>12/2026:</strong> One paper accepted to <b>CHI 2027</b></li>
+  <li style="margin-bottom: 0.4em;"><strong>12/2026:</strong> Honored to receive the <b><a href="https://foresight.org/prizes/norm-hardy-prize/" target="_blank">2026 Norm Hardy Prize</a></b> for usable security 🏆</li>
   <li style="margin-bottom: 0.4em;"><strong>10/2026:</strong> One paper accepted to <b>WACV 2027</b></li>
 	<li style="margin-bottom: 0.4em;"><strong>07/2026:</strong> Awarded <b>NSF CISE Future CoRe: Robust Intelligence (RI)</b> grant as PI. Grateful to NSF for the support!</li>
 	<!-- <li style="margin-bottom: 0.4em;"><strong>06/2026:</strong> Invited to serve as Area Chair for <b>WACV 2027</b></li> -->
